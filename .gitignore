@@ -1,0 +1,13 @@
+# Data outputs
+results/*.csv
+results/*.json
+results/*.png
+results/*.h5
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Colab
+.config/
